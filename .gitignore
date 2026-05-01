@@ -1,0 +1,29 @@
+# Arquivos que o Git deve IGNORAR
+
+# Senhas e chaves de API (CRITICO!)
+.env
+*.key
+config.secret.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Dados pesados
+dados/*.csv
+dados/*.json
+!dados/exemplo.csv
+
